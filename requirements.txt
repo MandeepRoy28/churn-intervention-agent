@@ -1,0 +1,42 @@
+# Core Dependencies
+langgraph==0.0.40
+langchain==0.1.10
+langchain-openai==0.0.8
+langchain-core==0.1.27
+
+# Vector Store
+faiss-cpu==1.8.0
+sentence-transformers==2.3.1
+
+# ML & Data Processing
+torch==2.2.0
+torch-geometric==2.5.0
+networkx==3.2.1
+numpy==1.26.3
+pandas==2.1.4
+scikit-learn==1.4.0
+
+# API & Web
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+httpx==0.26.0
+
+# Monitoring & Logging
+prometheus-client==0.19.0
+structlog==24.1.0
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+
+# Development
+black==24.1.1
+flake8==7.0.0
+mypy==1.8.0
